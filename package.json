@@ -36,7 +36,7 @@
     "tc": "tsc --noEmit"
   },
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   },
   "dependencies": {
     "@eslint-react/eslint-plugin": "^5.30.7",
@@ -63,7 +63,7 @@
   },
   "devDependencies": {
     "@solidjs/web": "2.0.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/semver": "^7.8.0",
     "solid-js": "^2.0.4"
