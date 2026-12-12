@@ -68,5 +68,5 @@
     "@types/semver": "^7.8.0",
     "solid-js": "^2.0.4"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.29.0"
 }
