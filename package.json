@@ -52,7 +52,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-solid": "^0.20.1",
     "eslint-plugin-vue": "^10.13.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "knitwork": "^1.3.0",
     "prettier": "^3.10.1",
     "projen": "^0.105.15",
