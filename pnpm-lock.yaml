@@ -251,7 +251,7 @@ importers:
     devDependencies:
       '@solidjs/web':
         specifier: 2.0.5
-        version: 2.0.5(solid-js@2.0.4)
+        version: 2.0.5(solid-js@2.0.6)
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -262,8 +262,8 @@ importers:
         specifier: ^7.8.0
         version: 7.8.0
       solid-js:
-        specifier: ^2.0.4
-        version: 2.0.4
+        specifier: ^2.0.6
+        version: 2.0.6
 
 packages:
 
@@ -504,8 +504,8 @@ packages:
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  '@solidjs/signals@2.0.4':
-    resolution: {integrity: sha512-U/Z0DOsoJO18Wsw/5piSrJhtj85nMOOD/ldn8ZP+CCA5RVcu4GDheNTOECOZwxCS+l7BVIzIakToJC91Q6lMXQ==}
+  '@solidjs/signals@2.0.6':
+    resolution: {integrity: sha512-AY8ZIcCPLAuS0MBX0QhDUtZmrah6rvfqIoUYoepDhugQG2IcCJ/qLpmwl+6uilF9K6Rn4ZT1OMqtq1ucgqJ2Dg==}
     engines: {node: '>=22.12.0'}
 
   '@solidjs/web@2.0.5':
@@ -1292,8 +1292,8 @@ packages:
     resolution: {integrity: sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==}
     engines: {node: '>=8'}
 
-  solid-js@2.0.4:
-    resolution: {integrity: sha512-RaBVDtzYGgQEAcMa9QgyT8UdzOayFgXJ1w1/f8vz7aoeF5tQDZwrHLfM1PDTIuprb8RdMWFGZwwyKCXtXEUX0w==}
+  solid-js@2.0.6:
+    resolution: {integrity: sha512-DhF2/EuNONgW5WLzfqnNC6mdCD5ubSjBZjnj1SW5/8U+B+pPRL6jg6pv82uJHRjtyOT05otgF1vzai9SHk6Lxg==}
     engines: {node: '>=22.12.0'}
 
   stable-hash-x@0.2.0:
@@ -1705,14 +1705,14 @@ snapshots:
 
   '@pkgr/core@0.3.6': {}
 
-  '@solidjs/signals@2.0.4': {}
+  '@solidjs/signals@2.0.6': {}
 
-  '@solidjs/web@2.0.5(solid-js@2.0.4)':
+  '@solidjs/web@2.0.5(solid-js@2.0.6)':
     dependencies:
       csstype: 3.2.3
       seroval: 1.8.2
       seroval-plugins: 1.8.0(seroval@1.8.2)
-      solid-js: 2.0.4
+      solid-js: 2.0.6
 
   '@types/esrecurse@4.3.1': {}
 
@@ -2443,9 +2443,9 @@ snapshots:
 
   shebang-regex@3.0.0: {}
 
-  solid-js@2.0.4:
+  solid-js@2.0.6:
     dependencies:
-      '@solidjs/signals': 2.0.4
+      '@solidjs/signals': 2.0.6
       seroval: 1.8.2
       seroval-plugins: 1.8.0(seroval@1.8.2)
 
