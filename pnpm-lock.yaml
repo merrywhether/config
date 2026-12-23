@@ -207,7 +207,7 @@ importers:
         specifier: ^10.1.9
         version: 10.1.9(eslint@10.16.0)
       eslint-plugin-import-x:
-        specifier: ^4.20.3
+        specifier: ^4.20.4
         version: 4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)
       eslint-plugin-perfectionist:
         specifier: ^5.14.0
