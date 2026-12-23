@@ -62,7 +62,7 @@
     "vue-eslint-parser": "^10.5.1"
   },
   "devDependencies": {
-    "@solidjs/web": "2.0.5",
+    "@solidjs/web": "2.0.6",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.4",
     "@types/semver": "^7.8.0",
