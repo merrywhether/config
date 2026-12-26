@@ -234,8 +234,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       projen:
-        specifier: ^0.105.43
-        version: 0.105.43(constructs@10.6.0)
+        specifier: ^0.105.46
+        version: 0.105.46(constructs@10.6.0)
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -1224,8 +1224,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  projen@0.105.43:
-    resolution: {integrity: sha512-fZvfwBayruQuQVDMKMZqLVtOxYL1CgGd+2bx6yY8L0gM/RVBtUHaJjzewUbphKc4kn0LAM6U0B04bSnuOuDuQg==}
+  projen@0.105.46:
+    resolution: {integrity: sha512-FZuGs9btt+aftZ2OSM+oGfy+vjikDdxiDaN7MRS2Eu6eyVHLzhuqkxEJ6/Ukvdr4Gu2MDZjQ0iVEr/EnZD6J6w==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -2400,7 +2400,7 @@ snapshots:
 
   prettier@3.10.3: {}
 
-  projen@0.105.43(constructs@10.6.0):
+  projen@0.105.46(constructs@10.6.0):
     dependencies:
       constructs: 10.6.0
 
